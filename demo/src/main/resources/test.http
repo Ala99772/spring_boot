@@ -1,0 +1,72 @@
+
+###
+
+###
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{ "nom": "ala",
+ "prenom": "KHALIL",
+ "email": "ala.mejri@example.com", 
+ "password": "pass12345" 
+}
+###
+GET http://localhost:8081/users
+ 
+
+###
+PUT http://localhost:8081/users/1
+Content-Type: application/json
+
+{ "nom": "laaribi"
+, "prenom": "ala",
+ "email": "ala.laaribi@exemple.Com", 
+ "password": "newpass1234"
+}
+###
+DELETE http://localhost:8081/users/1
+###
+GEt http://localhost:8081/users/epargne
+###
+
+POST http://localhost:8081/comptes/user/1
+Content-Type: application/json
+
+{
+  "numero": "CPT5001",
+  "typeCompte": "COURANT",
+  "solde": 8000.0,
+  "dateCreation": "2025-11-02"
+}
+###
+PUT http://localhost:8081/comptes/1
+Content-Type: application/json
+
+{
+  "numero": "CPT5001-UPDATED",
+  "typeCompte": "COURANT",
+  "solde": 12000.0,
+  "dateCreation": "2025-11-05"
+}
+###
+
+GET http://localhost:8081/comptes
+###
+DELETE http://localhost:8081/comptes/2
+###
+POST http://localhost:8081/transactions/effectuer?compteId=1&montant=700&type=Retrait
+Content-Type: application/json
+
+{
+  "typeTransaction": "Retrait",
+  "montant": 700.0,
+  
+}
+###
+GET http://localhost:8081/transactions
+###
+
+###
+DELETE http://localhost:8081/transactions/1
+###
+GET http://localhost:8081/transactions/1
